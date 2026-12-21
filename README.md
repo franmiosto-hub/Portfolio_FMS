@@ -9,6 +9,8 @@ Professional profile and method pages for **Fran Miočić-Stošić, PhD** — ex
 | File | Page |
 | --- | --- |
 | `index.html` | Profile — background, experience, technical capability, publications |
+| `projects.html` | Research projects, bachelor's thesis to PhD |
+| `leadership-delivery.html` | Leadership and programme delivery |
 | `dosy-binding-modelling.html` | Binding modelling in DOSY NMR |
 | `peptide-array-binding.html` | Peptide array binding and analysis |
 | `protein-expression-purification.html` | Protein expression, purification and characterization |
